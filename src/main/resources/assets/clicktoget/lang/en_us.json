@@ -1,0 +1,15 @@
+{
+	"key.category.clicktoget.main": "ClickToGet",
+	"key.clicktoget.use_best_tool": "Use Best Tool",
+
+	"clicktoget.message.equipped": "Equipped %s",
+	"clicktoget.message.crafted": "Crafted and equipped %s",
+	"clicktoget.message.already_holding": "%s is already the best choice",
+	"clicktoget.message.no_target": "Look at a block or a mob first",
+	"clicktoget.message.unbreakable": "%s can't be broken",
+	"clicktoget.message.instant": "%s breaks instantly by hand",
+	"clicktoget.message.no_tool": "No tool or materials for %s",
+	"clicktoget.message.no_weapon": "No weapon or materials to make one",
+	"clicktoget.message.needs_table": "You need a crafting table nearby",
+	"clicktoget.message.server_missing": "No suitable tool (auto-crafting needs ClickToGet on the server)"
+}

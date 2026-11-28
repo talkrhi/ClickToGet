@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "clicktoget",
+	"version": "${version}",
+	"name": "ClickToGet",
+	"description": "Press R to pull out the right tool for whatever you're looking at. No tool? It crafts one from what you're carrying.",
+	"authors": [
+		"Symere Alberts"
+	],
+	"contact": {
+		"homepage": "https://talkrhi.xyz"
+	},
+	"license": "GPL-3.0-only",
+	"icon": "assets/clicktoget/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"xyz.talkrhi.clicktoget.ClickToGet"
+		],
+		"client": [
+			"xyz.talkrhi.clicktoget.client.ClickToGetClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
